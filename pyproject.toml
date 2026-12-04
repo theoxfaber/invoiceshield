@@ -11,17 +11,17 @@ license = { text = "MIT" }
 requires-python = ">=3.11"
 # Pinned to the versions in requirements.txt (keep the two in sync; Dependabot bumps both).
 dependencies = [
-  "httpx==0.28.1",
-  "pydantic==2.14.2",
+  "httpx==0.29.0",
+  "pydantic==2.14.4",
   "pypdf==6.21.4",
-  "reportlab==5.1.0",
+  "reportlab==5.1.2",
   "Pillow==13.0.0",
   "cryptography==50.0.2",
 ]
 
 [project.optional-dependencies]
-test = ["pytest==9.2.0", "hypothesis==6.170.14"]
-dev = ["pytest==9.2.0", "hypothesis==6.170.14", "ruff==0.17.3", "pip-audit==2.10.1"]
+test = ["pytest==9.2.0", "hypothesis==6.170.27"]
+dev = ["pytest==9.2.0", "hypothesis==6.170.27", "ruff==0.17.6", "pip-audit==2.10.1"]
 
 [tool.setuptools.packages.find]
 include = ["agent*", "integrations*", "assembler*", "extractor*", "checker*", "providers*", "shield*", "structural*", "dataset*", "eval*", "ui*"]
